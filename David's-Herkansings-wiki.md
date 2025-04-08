@@ -56,3 +56,11 @@ Dit doe ik pas op het einde.
 <img width="676" alt="Screenshot 2025-04-08 at 14 08 22" src="https://github.com/user-attachments/assets/299a17a9-f8b4-4dec-ae24-29bd5b9b6873" />
 
 
+
+# JavaScript skills
+## Validator.js toevoegen
+Eerste stap om validator.js te gebruiken is om deze toe te voegen. Dit door command _npm i validator_, het installeren van de validator heb ik met behulp van de [NPM website](https://www.npmjs.com/package/validator) gedaan. 
+
+## Wachtwoord Vergeten functie toevoegen
+
+
