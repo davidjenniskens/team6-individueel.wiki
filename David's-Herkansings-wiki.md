@@ -39,5 +39,19 @@ Zo kwam Eslint met de volgende foutmeldingen bij command _npx eslint ._ in de Te
 
 Zoals je ziet zijn veel variabelen niet _defined_. **_Als ik kijk naar de JavaScript file waar ik aan heb gewerkt is dit er maar 1 gelukkig._** 
 
-Mijn eerste poging om van deze errors af te komen was door command _npx eslint --fix_ te gebruiken, aangezien dit command tussen de commandlijst stond die [ESLint.org](esling.org) vrij heeft gegeven. Dit bleek alleen niet te werken, aangezien dit geen "x is not defined" errors oplost. 
+Mijn eerste poging om van deze errors af te komen was door command _npx eslint --fix_ te gebruiken, aangezien dit command tussen de commandlijst stond die [ESLint.org](esling.org) vrij heeft gegeven. Dit bleek alleen niet te werken, aangezien dit geen "x is not defined" errors oplost. Ter voorbereiding van het oplossen heb ik eerst [Handling Undefined Variable Errors in Javascript - Codedamn](https://codedamn.com/news/javascript/javascript-undefined-variable-error#) doorgelezen. Uiteindelijk heb ik gekeken naar de errors en zag dat bij het merendeel van de code _'process' is not defined_ stond. Process is een _global object_ in Node.js.
+
+<img width="800" alt="Screenshot 2025-04-08 at 10 49 59" src="https://github.com/user-attachments/assets/4052aa40-afb1-41eb-9fe7-84f179d4b93c" />
+Deze code heb ik opgevraagd bij CoPilot waarin ik mij afvroeg wat ik moest doen als een 'process not defined' was. 
+
+Uiteindelijk merkte ik dat deze code niet helemaal klopt, dus heb ik, op aanraden van Maks, ESlint opnieuw geïnstalleerd aan de hand van [Manually Start up ESlint](https://eslint.org/docs/latest/use/getting-started#manual-set-up).  
+
+Nu moest ik de ESLint.config.js opnieuw schrijven, maar gebruik ik het oude bestand van het project als hulpmiddel. 
+
+## Contrast ratio checker
+Dit doe ik pas op het einde. 
+
+## Kleurvariablen aanmaken
+
+
 
