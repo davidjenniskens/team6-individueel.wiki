@@ -1,9 +1,12 @@
 # Introductie
 Ter voorbereiding van mijn herkansing heb ik een lijst gemaakt van alle punten die ik wil verbeteren/toevoegen, zo was mijn feedback dat er niet genoeg diepgang in JavaScript was en ik nog punten kon scoren op Vakkundig Ontwerpen.
 
-Dingen die ik wil aanpassen/doen:
-Vakkundig ontwerpen:
-- Gebruik maken van linter om code te valideren, is al wel geïnstalleerd. **Aantonen dat ik dit heb gedaan**.
+***
+
+
+## Dingen die ik wil aanpassen/doen:
+### Vakkundig ontwerpen:
+- Gebruik maken van linter om code te valideren, is al wel geïnstalleerd. **Doen** en **Aantonen dat ik dit heb gedaan**.
 - Contrast ratio checker op alle elementen checken, **Aantonen dat ik dit heb gedaan**. 
 - Kleurvariablen aanmaken voor het project. **Doen** en **Aantonen dat ik dit heb gedaan**. 
 - Security: 
@@ -13,22 +16,28 @@ Vakkundig ontwerpen:
   * Validator.js gebruiken **Doen**
 - Onderzoeken hoe de performance van de website omhoog kan, door bijv. minify-en van CSS en frontend JS code, gebruik Lazyload. **Doen**
 
-Javascript skills:
+### Javascript skills:
 - “Wachtwoord vergeten” functie toevoegen - bcrypt library. —> Verstuurd mail. **Doen**
 - Wachtwoord moet voldoen aan zoveel tekens, kleine letter en grote letters, live feedback tijdens het typen. **Doen**
 - Validator.js gebruiken. **Doen**
 - Animaties met een JS Library (Anime Js, Three JS of ScrollReveal) **Extra**
 
-Extra’s:
+### Extra’s:
 - Wellicht met keyframe animaties werken (waar op de website is hier nog plek voor/Javascript library gebruiken voor Animatie (Thee JS, Anime JS). 
 - Als wachtwoord nu niet overeen komt, res.send("Wachtwoord komt niet overeen”), hier een res.render(pages/pagina) van maken en ontwerpen. 
 - Cursor veranderen in een zwart bolletje, verandert van kleur als hij over tekst of buttons heen gaat. Inspiratie opgedaan bij [studiovibe.nl](https://studiovibe.nl).
 
 
 # Vakkundig Ontwerpen
-## Gebruik maken van *Eslint*
-Een deel van vakkundig ontwerpen is het schrijven van nette code. Ter voorbereiding van mijn herkansing heb ik namelijk eerst gekeken naar alle errors die Eslint opgeeft. Zo kan ik aan een schone lei beginnen en heb ik ook geen foute code die mij later in de weg gaat zitten. Zo kwam Eslint met de volgende foutmeldingen: 
+## Gebruik maken van *ESlint*
+Een deel van vakkundig ontwerpen is het schrijven van nette code. Ter voorbereiding van mijn herkansing heb ik namelijk eerst gekeken naar alle errors die ESlint opgeeft. Zo kan ik aan een schone lei beginnen en heb ik ook geen foute code die mij later in de weg gaat zitten. 
+ESlint was al geïnstalleerd, zo stond de eslint module (eslint.config.mjs) al in de hoofdmap en zo ingesteld dat de JavaScript wordt gecontroleerd op inhoudelijke fouten en in de browser draait en de `.eslintrc.*` stond in al in de .gitignore. 
+
+Zo kwam Eslint met de volgende foutmeldingen bij command _npx eslint ._ in de Terminal: 
  
 <img width="800" alt="Screenshot van eslint errors" src="https://github.com/user-attachments/assets/b1bc30fb-eed9-47a1-99cf-f15a6790da1d" />
 
+Zoals je ziet zijn veel variabelen niet _defined_. **_Als ik kijk naar de JavaScript file waar ik aan heb gewerkt is dit er maar 1 gelukkig._** 
+
+Mijn eerste poging om van deze errors af te komen was door command _npx eslint --fix_ te gebruiken, aangezien dit command tussen de commandlijst stond die [ESLint.org](esling.org) vrij heeft gegeven. Dit bleek alleen niet te werken, aangezien dit geen "x is not defined" errors oplost. 
 
