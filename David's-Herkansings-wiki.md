@@ -53,13 +53,24 @@ Dit doe ik pas op het einde.
 
 ## Kleurvariabelen aanmaken
 
-<img width="676" alt="Screenshot 2025-04-08 at 14 08 22" src="https://github.com/user-attachments/assets/299a17a9-f8b4-4dec-ae24-29bd5b9b6873" />
+<img width="700" alt="Screenshot 2025-04-08 at 14 08 22" src="https://github.com/user-attachments/assets/299a17a9-f8b4-4dec-ae24-29bd5b9b6873" />
 
 
 
 # JavaScript skills
-## Validator.js toevoegen
-Eerste stap om validator.js te gebruiken is om deze toe te voegen. Dit door command _npm i validator_, het installeren van de validator heb ik met behulp van de [NPM website](https://www.npmjs.com/package/validator) gedaan. 
+## Validator.js toevoegen voor mailadres
+Eerste stap om validator.js te gebruiken is om deze toe te voegen. Dit door command _npm i validator_, het installeren van de validator heb ik met behulp van de [NPM website](https://www.npmjs.com/package/validator) gedaan. Verder heb ik de onderstaande code toegevoegd aan de server.js, maar heb ik alleen de _var_ veranderd naar een _const_. 
+<img width="700" alt="Screenshot 2025-04-08 at 14 45 16" src="https://github.com/user-attachments/assets/41805b89-fea9-486b-8a85-295d9d55e439" />
+
+De tweede stap was om urlencoded toe te voegen, deze stond al in de server.js. Deze hoefde ik dus ook niet toe te voegen.  
+<img width="300" alt="Screenshot 2025-04-08 at 15 03 55" src="https://github.com/user-attachments/assets/1046d418-f132-4bc1-a1dd-35c2c6d60037" />
+
+Via [NPM website](https://www.npmjs.com/package/validator) stond er ook een lijst met alle mogelijke validators. Aangezien ik de email wil valideren kan ik de volgende validator gebruiken, **isEmail**. Terwijl ik al bezig was met verdere stappen kwam ik ook normalizeEmail(email [, options]) tegen tussen de lijst. Deze maakt o.a. van DAVIDJENNISKENS@GMAIL.COM -> davidjenniskens@gmail.com. Hij kan nog meer dan alleen dit. Zo heb ik aan CoPilot gevraagd of hij een voorbeeldcode voor mij zou kunnen schrijven met isEmail, zodat ik deze zelf nog kon aanpassen naar onze eigen code. 
+
+<img width="700" alt="Screenshot 2025-04-08 at 15 43 17" src="https://github.com/user-attachments/assets/3511f747-fcac-4fbc-94e6-20ffdb1635d6" />
+
+Validator.js is eigenlijk een dubbele check. Toen ik bezig was met het coderen, had ik de hele tijd in mijn hoofd dat Sabrina had gezegd dat er ook wordt gecheckt of het een email is. Aangezien ik daar geen code van in zag in de server.js, keek ik naar de html van de aanmeld- en inlogpagina. Toen zag ik <input name="email" type="email" required> staan, toen heb ik dit opgezocht en bleek dat dit inderdaad al een check vanuit de browser is naar een juiste emailadresformaat. Gelukkig is mijn werk niet voor niks, aangezien de gebruiker <input name="email" type="email" required> kan uitschakelen via Inspecteren, de gebruiker kan niet de validator.isEmail uitschakelen. Dit zorgt ervoor dat er dus geen onjuiste emailadressen in de database komen te staan. Ook is het een stukje veiligheid wat je in de server brengt. 
+
 
 ## Wachtwoord Vergeten functie toevoegen
 
