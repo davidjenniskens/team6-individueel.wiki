@@ -99,6 +99,7 @@ Dit ging mij eigenlijk redelijk makkelijk af en duurde een stuk minder lang. Voo
 
 Nog even testen: 
 
+<img width="800" alt="Screenshot 2025-04-09 at 13 53 22" src="https://github.com/user-attachments/assets/6b152ebb-26cd-48b8-a9b4-7c80262c30cb" />
 
 Het werkt!✅
 
