@@ -49,7 +49,7 @@ Uiteindelijk merkte ik dat deze code niet helemaal klopt, dus heb ik, op aanrade
 Nu moest ik de ESLint.config.js opnieuw schrijven, maar gebruik ik het oude bestand van het project als hulpmiddel. 
 
 ## Contrast ratio checker
-Dit doe ik pas op het einde. 
+Dit doe ik pas op het einde en tussendoor. 
 
 ## Kleurvariabelen aanmaken
 
@@ -71,7 +71,12 @@ Via [NPM website](https://www.npmjs.com/package/validator) stond er ook een lijs
 
 Validator.js is eigenlijk een dubbele check. Toen ik bezig was met het coderen, had ik de hele tijd in mijn hoofd dat Sabrina had gezegd dat er ook wordt gecheckt of het een email is. Aangezien ik daar geen code van in zag in de server.js, keek ik naar de html van de aanmeld- en inlogpagina. Toen zag ik `<input name="email" type="email" required>` staan, toen heb ik dit opgezocht en bleek dat dit inderdaad al een check vanuit de browser is naar een juiste emailadresformaat. Gelukkig is mijn werk niet voor niks, aangezien de gebruiker `<input name="email" type="email" required>` kan uitschakelen via Inspecteren, de gebruiker kan niet de validator.isEmail uitschakelen. Dit zorgt ervoor dat er dus geen onjuiste emailadressen in de database komen te staan. Ook is het een stukje veiligheid wat je in de server brengt, dit past dus weer in de competentie Vakkundig Ontwerpen, aangezien dit onder een van de thema's valt. 
 
+De code die ik had gekopieerd van [NPM website](https://www.npmjs.com/package/validator) om de validator te installeren had ik inclusief een functie gekopieerd, dit zorgde ervoor dat mijn code niet werkte. Als ik nu via Inspect Modus de `<type = "email">` verwijder en probeer aan te melden met "blabla" of een ander ongeldig emailadresformaat, dan komt het volgende scherm:
+<img width="800" alt="Screenshot 2025-04-09 at 12 34 43" src="https://github.com/user-attachments/assets/4b1dede9-01f0-4ead-a814-8e2ceaa99e3f" />
 
+Het werkt✅
+
+Ik vond dit best een leuk onderdeel, aangezien ik zelf ook dingen herkende in de code die niet klopte. Zoals bijv. de functie die in de code stond, waardoor het niet werkte. Ook kon ik mijzelf eigenlijk heel goed wegwijs maken door de code in de server.js, zonder dat ik het had geschreven. Zo had ik bij het project alleen wat routes geschreven, maar dat was dan weer een redelijk makkelijk onderdeel. De combinatie van weten wat de code betekent en de opmerkingen van Maja en Sabrina erbij waren voor mij genoeg om goed te weten waar ik mijn eigen code kon toevoegen. 
 ## Wachtwoord Vergeten functie toevoegen
 
 
