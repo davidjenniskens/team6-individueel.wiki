@@ -108,3 +108,6 @@ Ook zal ik nog een stuk UX erbij moeten voegen, om mensen al feed forward te gev
 Zo heb ik een vraagteken naast het input field gezet en een omschrijving waar een wachtwoord aan moet voldoen. Dit heb ik met een hover: state gedaan waar ik het tekstveld op `opacity: 0` en 'opacity: 1' zet. Dit is voor mij een makkelijke manier om een soort pop-up melding te laten zien. 
 
 <img width="800" alt="Screenshot 2025-04-09 at 17 54 27" src="https://github.com/user-attachments/assets/38eff25e-2785-43d1-afbf-435eb21df250" />
+
+## Wachtwoord Vergeten functie toevoegen
+
