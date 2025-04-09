@@ -79,6 +79,20 @@ Het werkt✅
 
 Ik vond dit best een leuk onderdeel, aangezien ik zelf ook dingen herkende in de code die niet klopte. Zoals bijv. de functie die in de code stond, waardoor het niet werkte. Ook kon ik mijzelf eigenlijk heel goed wegwijs maken door de code in de server.js, zonder dat ik het had geschreven. Zo had ik bij het project alleen wat routes geschreven, maar dat was dan weer een redelijk makkelijk onderdeel. De combinatie van weten wat de code betekent en de opmerkingen van Maja en Sabrina erbij waren voor mij genoeg om goed te weten waar ik mijn eigen code kon toevoegen. 
 
-## Wachtwoord Vergeten functie toevoegen
+## Sterk wachtwoord toevoegen
+Momenteel als ik via de Inspect Modus de form aanpas zodat ik zonder wachtwoord een account kan aanmaken, lukt dit. Dit wil ik bij dit onderdeel verplicht maken en ervoor zorgen dat gebruikers een sterk wachtwoord gebruiken. Via de validator.js library ([NPM website](https://www.npmjs.com/package/validator)) vond ik de isStrongPassword validator. Deze kan je zelf nog naar eigen wensen aanpassen, maar hij controleert standaard op:
+- Minimaal 8 tekens
+- Minimaal 1 hoofdletter
+- Minimaal 1 kleine letter
+- Minimaal 1 cijfer
+- Minimaal 1 speciaal teken
 
+Op basis van de code die ik eerder met isEmail heb geschreven, heb ik zelf geprobeerd de code te schrijven. 
 
+Op het begin begon ik met 'const password = validator.isStrongPassword{' , hier haalde ik nog twee stukken code door elkaar. Gelukkig had ik deze fout zelf door, doordat ik zelf al doorhad dat ik zo niet door kon. Uiteindelijk heb ik de volgende code helemaal zelf geschreven zonder hulp van een format die CoPilot heeft gemaakt:
+
+<img width="800" alt="Screenshot 2025-04-09 at 13 37 24" src="https://github.com/user-attachments/assets/ba253136-4f19-4b6c-98d9-1215d17e750b" />
+
+Deze heb ik onder de code van het valideren en opschonen van de email gedaan, aangezien dit de volgende stap is bij het aanmelden.
+
+Dit ging mij eigenlijk redelijk makkelijk af en duurde een stuk minder lang. Vooral omdat ik nu wist hoe ik de code moest formatten en hoe het werkt om een library toe te voegen. Dus ondanks dat ik de code zelf heb geschreven en een foutje had gemaakt op het begin, ging dit mij een stuk makkelijker af.
