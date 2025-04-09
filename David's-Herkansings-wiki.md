@@ -95,7 +95,7 @@ Op het begin begon ik met 'const password = validator.isStrongPassword{' , hier 
 
 Deze heb ik onder de code van het valideren en opschonen van de email gedaan, aangezien dit de volgende stap is bij het aanmelden.
 
-Dit ging mij eigenlijk redelijk makkelijk af en duurde een stuk minder lang. Vooral omdat ik nu wist hoe ik de code moest formatten en hoe het werkt om een library toe te voegen. Dus ondanks dat ik de code zelf heb geschreven en een foutje had gemaakt op het begin, ging dit mij een stuk makkelijker af.
+Dit ging mij eigenlijk redelijk makkelijk af en duurde een stuk minder lang. Vooral omdat ik nu wist hoe ik de code moest formatten en hoe het werkt om een validator/deel van een library toe te voegen. Dus ondanks dat ik de code zelf heb geschreven en een foutje had gemaakt op het begin, ging dit mij een stuk makkelijker af.
 
 Nog even testen: 
 
