@@ -75,7 +75,7 @@ De code die ik had gekopieerd van [NPM website](https://www.npmjs.com/package/va
 
 <img width="700" alt="Screenshot 2025-04-09 at 12 34 43" src="https://github.com/user-attachments/assets/4b1dede9-01f0-4ead-a814-8e2ceaa99e3f" />
 
-Het werkt✅
+Het werkt!✅
 
 Ik vond dit best een leuk onderdeel, aangezien ik zelf ook dingen herkende in de code die niet klopte. Zoals bijv. de functie die in de code stond, waardoor het niet werkte. Ook kon ik mijzelf eigenlijk heel goed wegwijs maken door de code in de server.js, zonder dat ik het had geschreven. Zo had ik bij het project alleen wat routes geschreven, maar dat was dan weer een redelijk makkelijk onderdeel. De combinatie van weten wat de code betekent en de opmerkingen van Maja en Sabrina erbij waren voor mij genoeg om goed te weten waar ik mijn eigen code kon toevoegen. 
 
@@ -96,3 +96,10 @@ Op het begin begon ik met 'const password = validator.isStrongPassword{' , hier 
 Deze heb ik onder de code van het valideren en opschonen van de email gedaan, aangezien dit de volgende stap is bij het aanmelden.
 
 Dit ging mij eigenlijk redelijk makkelijk af en duurde een stuk minder lang. Vooral omdat ik nu wist hoe ik de code moest formatten en hoe het werkt om een library toe te voegen. Dus ondanks dat ik de code zelf heb geschreven en een foutje had gemaakt op het begin, ging dit mij een stuk makkelijker af.
+
+Nog even testen: 
+
+
+Het werkt!✅
+
+Ook zal ik nog een stuk UX erbij moeten voegen, om mensen al feed forward te geven dat hun wachtwoord aan bepaalde voorwaarden moet voldoen. Idealiter geef ik live feedback als mensen hun wachtwoord aan het typen zijn, dus dat de tekst donker wordt als ze bijvoorbeeld 8 tekens hebben getypt. Voor nu geef ik het alleen vooraf aan. 
