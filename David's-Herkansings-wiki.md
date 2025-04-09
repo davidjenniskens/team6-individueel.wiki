@@ -99,8 +99,12 @@ Dit ging mij eigenlijk redelijk makkelijk af en duurde een stuk minder lang. Voo
 
 Nog even testen: 
 
-<img width="800" alt="Screenshot 2025-04-09 at 13 53 22" src="https://github.com/user-attachments/assets/6b152ebb-26cd-48b8-a9b4-7c80262c30cb" />
+<img width="800" alt="Screenshot 2025-04-09 at 16 17 22" src="https://github.com/user-attachments/assets/456737b8-59e3-43a6-97e4-c5895fbe3b48" />
 
 Het werkt!✅
 
 Ook zal ik nog een stuk UX erbij moeten voegen, om mensen al feed forward te geven dat hun wachtwoord aan bepaalde voorwaarden moet voldoen. Idealiter geef ik live feedback als mensen hun wachtwoord aan het typen zijn, dus dat de tekst donker wordt als ze bijvoorbeeld 8 tekens hebben getypt. Voor nu geef ik het alleen vooraf aan. 
+
+Zo heb ik een vraagteken naast het input field gezet en een omschrijving waar een wachtwoord aan moet voldoen. Dit heb ik met een hover: state gedaan waar ik het tekstveld op `opacity: 0` en 'opacity: 1' zet. Dit is voor mij een makkelijke manier om een soort pop-up melding te laten zien. 
+
+<img width="800" alt="Screenshot 2025-04-09 at 17 54 27" src="https://github.com/user-attachments/assets/38eff25e-2785-43d1-afbf-435eb21df250" />
