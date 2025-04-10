@@ -23,7 +23,7 @@ Ter voorbereiding van mijn herkansing heb ik een lijst gemaakt van alle punten d
 - Animaties met een JS Library (Anime Js, Three JS of ScrollReveal) **Extra**
 
 ### Extra’s:
-- Wellicht met keyframe animaties werken (waar op de website is hier nog plek voor/Javascript library gebruiken voor Animatie (Thee JS, Anime JS). 
+- Wellicht met keyframe animaties werken (waar op de website is hier nog plek voor/Javascript library gebruiken voor Animatie (Three JS, Anime JS). 
 - Als wachtwoord nu niet overeen komt, res.send("Wachtwoord komt niet overeen”), hier een res.render(pages/pagina) van maken en ontwerpen. 
 - Cursor veranderen in een zwart bolletje, verandert van kleur als hij over tekst of buttons heen gaat. Inspiratie opgedaan bij [studiovibe.nl](https://studiovibe.nl).
 
@@ -105,7 +105,7 @@ Het werkt!✅
 
 Ook zal ik nog een stuk UX erbij moeten voegen, om mensen al feed forward te geven dat hun wachtwoord aan bepaalde voorwaarden moet voldoen. Idealiter geef ik live feedback als mensen hun wachtwoord aan het typen zijn, dus dat de tekst donker wordt als ze bijvoorbeeld 8 tekens hebben getypt. Voor nu geef ik het alleen vooraf aan. 
 
-Zo heb ik een vraagteken naast het input field gezet en een omschrijving waar een wachtwoord aan moet voldoen. Dit heb ik met een hover: state gedaan waar ik het tekstveld op `opacity: 0` en 'opacity: 1' zet. Dit is voor mij een makkelijke manier om een soort pop-up melding te laten zien. 
+Zo heb ik een vraagteken naast het input field gezet en een omschrijving waar een wachtwoord aan moet voldoen. Dit heb ik met een hover: state gedaan waar ik het tekstveld op `opacity: 0` en `opacity: 1` zet. Dit is voor mij een makkelijke manier om een soort pop-up melding te laten zien. 
 
 <img width="800" alt="Screenshot 2025-04-09 at 17 54 27" src="https://github.com/user-attachments/assets/38eff25e-2785-43d1-afbf-435eb21df250" />
 
