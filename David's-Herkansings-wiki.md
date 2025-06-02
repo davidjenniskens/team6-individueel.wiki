@@ -109,5 +109,14 @@ Zo heb ik een vraagteken naast het input field gezet en een omschrijving waar ee
 
 <img width="800" alt="Screenshot 2025-04-09 at 17 54 27" src="https://github.com/user-attachments/assets/38eff25e-2785-43d1-afbf-435eb21df250" />
 
+** Verbetering van vorige hoofdstuk 
+Hierboven zeg ik dat het werkt, maar eigenlijk stuur ik de gebruikers naar een externe website waar ze een foutmelding krijgen wat natuurlijk niet correct is. Het beste en logische is als ik mensen de foutmelding op de aanmeldpagina geef natuurlijk. Daarom heb ik gekeken naar code die al in de server.js stond als er een foutmelding werd gegeven, als er bijvoorbeeld geen match is gevonden. Dit was op de volgende manier geformatteerd:
+
+<img width="522" alt="Screenshot 2025-06-02 at 22 19 15" src="https://github.com/user-attachments/assets/4cccdb4c-9718-44e9-a7ba-a127e22cdd09" />
+
+Nu wet ik dat ik met **res.render** de aanmeldpagina kan terugsturen, alleen moet hier dus nog een errorMessage bij. Dit heb ik uiteindelijk met ChatGPT moeten opzoeken, maar was na de eerste keer makkelijk toe te passen op de andere 
+
+
+
 ## Wachtwoord Vergeten functie toevoegen
 
