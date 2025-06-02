@@ -120,11 +120,16 @@ Nu wet ik dat ik met **return res.render** de aanmeldpagina kan terugsturen i.p.
 
 <img width="800" alt="Screenshot 2025-06-02 at 22 26 05" src="https://github.com/user-attachments/assets/14e97497-b8a7-45bb-ba8c-d86844cd9368" />
 
-Hij gaaf nu alleen nog de foutmelding dat errorMessage nog niet gedefineerd was in de EJS, waardoor de pagina niet kon laden. Omdat ik nog niet helemaal wist hoe errorMessage werkte, heb ik dit ook even met ChatGPT opgezocht. Deze gaf mij toen de gemakkelijke code met app.get en een route die ik eigenlijk ook wel zelf had kunnen bedenken. De errorMessage is gedefineerd als "null", wat prima is aangezien er nog geen fout e-mailadres is ingevoerd als de aanmeldpagina wordt opgehaald. 
+Hij gaaf nu alleen nog de foutmelding dat errorMessage nog niet gedefineerd was in de EJS, waardoor de pagina niet kon laden. Omdat ik nog niet helemaal wist hoe errorMessage werkte, heb ik dit ook even met ChatGPT opgezocht. Deze gaf mij toen de gemakkelijke code met app.get en een route die ik eigenlijk ook wel zelf had kunnen bedenken. De errorMessage is gedefineerd als "null", wat prima is aangezien er nog geen fout e-mailadres is ingevoerd als de aanmeldpagina wordt opgehaald. De errorMessage heb ik uiteindelijk nog wat styling meegegeven om het nog even extra op te laten vallen. Zie screenshot hieronder. 
 
 <img width="500" alt="Screenshot 2025-06-02 at 22 44 42" src="https://github.com/user-attachments/assets/fff35231-4a80-4ea3-8ec7-bf4c1317cc30" /> 
 
 Met behulp van [ChatGPT](https://chatgpt.com/share/683e0d81-491c-8000-877a-3a003790061d)
+
+Resultaat:
+
+<img width="400" alt="Screenshot 2025-06-02 at 22 55 05" src="https://github.com/user-attachments/assets/a788f4dd-419f-49e9-9f32-dc70cd3be902" />
+
 
 
 ## Wachtwoord Vergeten functie toevoegen
