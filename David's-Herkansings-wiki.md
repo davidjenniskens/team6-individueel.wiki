@@ -109,13 +109,22 @@ Zo heb ik een vraagteken naast het input field gezet en een omschrijving waar ee
 
 <img width="800" alt="Screenshot 2025-04-09 at 17 54 27" src="https://github.com/user-attachments/assets/38eff25e-2785-43d1-afbf-435eb21df250" />
 
-** Verbetering van vorige hoofdstuk 
+### Verbetering van vorige hoofdstuk 
+
 Hierboven zeg ik dat het werkt, maar eigenlijk stuur ik de gebruikers naar een externe website waar ze een foutmelding krijgen wat natuurlijk niet correct is. Het beste en logische is als ik mensen de foutmelding op de aanmeldpagina geef natuurlijk. Daarom heb ik gekeken naar code die al in de server.js stond als er een foutmelding werd gegeven, als er bijvoorbeeld geen match is gevonden. Dit was op de volgende manier geformatteerd:
 
-<img width="522" alt="Screenshot 2025-06-02 at 22 19 15" src="https://github.com/user-attachments/assets/4cccdb4c-9718-44e9-a7ba-a127e22cdd09" />
+<img width="500" alt="Screenshot 2025-06-02 at 22 19 15" src="https://github.com/user-attachments/assets/4cccdb4c-9718-44e9-a7ba-a127e22cdd09" />
 
-Nu wet ik dat ik met **res.render** de aanmeldpagina kan terugsturen, alleen moet hier dus nog een errorMessage bij. Dit heb ik uiteindelijk met ChatGPT moeten opzoeken, maar was na de eerste keer makkelijk toe te passen op de andere 
+Nu wet ik dat ik met **return res.render** de aanmeldpagina kan terugsturen i.p.v. met **return res.status(400).send("Foutmelding")**. Hier moet hier dus alleen nog een bericht (errorMessage) bij die aangeeft wat de fout is. Dit heb ik uiteindelijk met ChatGPT moeten opzoeken, maar was na de eerste keer makkelijk toe te passen op de andere regels. Zo had ik uiteindelijk de volgende code:
 
+
+<img width="800" alt="Screenshot 2025-06-02 at 22 26 05" src="https://github.com/user-attachments/assets/14e97497-b8a7-45bb-ba8c-d86844cd9368" />
+
+Hij gaaf nu alleen nog de foutmelding dat errorMessage nog niet gedefineerd was in de EJS, waardoor de pagina niet kon laden. Omdat ik nog niet helemaal wist hoe errorMessage werkte, heb ik dit ook even met ChatGPT opgezocht. Deze gaf mij toen de gemakkelijke code met app.get en een route die ik eigenlijk ook wel zelf had kunnen bedenken. De errorMessage is gedefineerd als "null", wat prima is aangezien er nog geen fout e-mailadres is ingevoerd als de aanmeldpagina wordt opgehaald. 
+
+<img width="500" alt="Screenshot 2025-06-02 at 22 44 42" src="https://github.com/user-attachments/assets/fff35231-4a80-4ea3-8ec7-bf4c1317cc30" /> 
+
+Met behulp van [ChatGPT](https://chatgpt.com/share/683e0d81-491c-8000-877a-3a003790061d)
 
 
 ## Wachtwoord Vergeten functie toevoegen
