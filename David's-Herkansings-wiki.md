@@ -18,11 +18,11 @@ Ter voorbereiding van mijn herkansing heb ik een lijst gemaakt van alle punten d
 
 ### Javascript skills:
 - “Wachtwoord vergeten” functie toevoegen - bcrypt library. —> Verstuurd mail. **Doen**
-- Wachtwoord moet voldoen aan zoveel tekens, kleine letter en grote letters, live feedback tijdens het typen. **Doen**
+- Wachtwoord moet voldoen aan zoveel tekens, kleine letter en grote letters**Doen**
 - Validator.js gebruiken. **Doen**
-- Animaties met een JS Library (Anime Js, Three JS of ScrollReveal) **Extra**
 
 ### Extra’s:
+- Animaties met een JS Library (Anime Js, Three JS of ScrollReveal) **Extra**
 - Wellicht met keyframe animaties werken (waar op de website is hier nog plek voor/Javascript library gebruiken voor Animatie (Three JS, Anime JS). 
 - Als wachtwoord nu niet overeen komt, res.send("Wachtwoord komt niet overeen”), hier een res.render(pages/pagina) van maken en ontwerpen. 
 - Cursor veranderen in een zwart bolletje, verandert van kleur als hij over tekst of buttons heen gaat. Inspiratie opgedaan bij [studiovibe.nl](https://studiovibe.nl).
@@ -77,7 +77,7 @@ De code die ik had gekopieerd van [NPM website](https://www.npmjs.com/package/va
 
 Het werkt!✅
 
-Ik vond dit best een leuk onderdeel, aangezien ik zelf ook dingen herkende in de code die niet klopte. Zoals bijv. de functie die in de code stond, waardoor het niet werkte. Ook kon ik mijzelf eigenlijk heel goed wegwijs maken door de code in de server.js, zonder dat ik het had geschreven. Zo had ik bij het project alleen wat routes geschreven, maar dat was dan weer een redelijk makkelijk onderdeel. De combinatie van weten wat de code betekent en de opmerkingen van Maja en Sabrina erbij waren voor mij genoeg om goed te weten waar ik mijn eigen code kon toevoegen. 
+Ik vond dit best een leuk onderdeel, aangezien ik zelf ook dingen herkende in de code die niet klopte. Zoals bijv. de functie die in de code stond, waardoor het niet werkte. Ook kon ik mijzelf eigenlijk heel goed wegwijs maken door de code in de server.js, zonder dat ik het had geschreven. Zo had ik bij het project alleen wat routes geschreven in de server.js, maar dat was een makkelijk onderdeel. De combinatie van weten wat de code betekent en de opmerkingen van Maja en Sabrina erbij waren voor mij genoeg om goed te weten waar ik mijn eigen code kon toevoegen. 
 
 ## Sterk wachtwoord toevoegen
 Momenteel als ik via de Inspect Modus de form aanpas zodat ik zonder wachtwoord een account kan aanmaken, lukt dit. Dit wil ik bij dit onderdeel verplicht maken en ervoor zorgen dat gebruikers een sterk wachtwoord gebruiken. Via de validator.js library ([NPM website](https://www.npmjs.com/package/validator)) vond ik de isStrongPassword validator. Deze kan je zelf nog naar eigen wensen aanpassen, maar hij controleert standaard op:
