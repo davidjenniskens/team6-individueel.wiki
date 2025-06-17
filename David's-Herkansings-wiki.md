@@ -132,5 +132,11 @@ Resultaat:
 
 
 
-## Wachtwoord Vergeten functie toevoegen
+## Loading state toevoegen
+Terwijl ik bezig was met de code van DLO over _API met loading state en foutafhandeling_ te kopiëren en in mijn eigen code te verwerken, zag ik dat wij al een loading state hadden op onze pagina. Dit gebeurt namelijk tijdens het zoeken naar artiesten in de Spotify API. Maar ik wilde een loading state toevoegen bij de **Opgeslagen Artiesten** pagina. 
 
+Ik heb eerst de code overgenomen van DLO. Bij het zoeken naar de url in `const response = await fetch(...) ` in de server.js kwam er achter dat er een link was naar de Spotify API. Zie onderstaande link:
+
+<img width="400" alt="Screenshot 2025-06-16 at 22 27 35" src="https://github.com/user-attachments/assets/57a14c58-5a27-466d-a470-3c9c0f1fc604" />
+
+Deze haalt alleen maar 1 artiest op en niet de opgeslagen artiesten. Hier kwam ik later achter m.b.v. ChatGPT dat de opgeslagen artiesten uit de back-end komen. Je haalt dus de ArtistsID op bij de Get/opgeslagen-artiesten route, deze wordt dus samen met de pagina opgehaald. Hier heb je dus ook geen loading state voor nodig. Daarom ga ik het _faken_.
