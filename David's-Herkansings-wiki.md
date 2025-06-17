@@ -139,4 +139,4 @@ Ik heb eerst de code overgenomen van DLO. Bij het zoeken naar de url in `const r
 
 <img width="400" alt="Screenshot 2025-06-16 at 22 27 35" src="https://github.com/user-attachments/assets/57a14c58-5a27-466d-a470-3c9c0f1fc604" />
 
-Deze haalt alleen maar 1 artiest op en niet de opgeslagen artiesten. Hier kwam ik later achter m.b.v. ChatGPT dat de opgeslagen artiesten uit de back-end komen. Je haalt dus de ArtistsID op bij de Get/opgeslagen-artiesten route, deze wordt dus samen met de pagina opgehaald. Hier heb je dus ook geen loading state voor nodig. Daarom ga ik het _faken_.
+Deze haalt alleen maar 1 artiest op en niet de opgeslagen artiesten. Hier kwam ik later achter m.b.v. ChatGPT dat de opgeslagen artiesten uit de back-end komen. Je haalt dus de ArtistsID op bij de Get/opgeslagen-artiesten route, deze wordt dus samen met de pagina opgehaald. Hier heb je dus ook geen loading state voor nodig. Daarom ga ik het _faken_ om een gevoel te geven aan de gebruiker dat er iets is gebeurt.
