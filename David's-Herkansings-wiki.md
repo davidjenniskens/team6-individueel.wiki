@@ -16,7 +16,7 @@ Ter voorbereiding van mijn herkansing heb ik een lijst gemaakt van alle punten d
   * Staat al een hash/bcrypt in voor wachtwoord. 
   * xss wordt ook al gebruikt. 
   * Validator.js gebruiken **Doen**
-- Onderzoeken hoe de performance van de website omhoog kan, door bijv. minify-en van CSS en frontend JS code, gebruik Lazyload. **Doen**
+- Onderzoeken hoe de performance van de website omhoog kan, door bijv. minify-en van CSS **Doen**
 
 ### Javascript skills:
 - “Wachtwoord vergeten” functie toevoegen - bcrypt library. —> Verstuurd mail. **Doen**
