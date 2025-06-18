@@ -10,6 +10,8 @@ Ter voorbereiding van mijn herkansing heb ik een lijst gemaakt van alle punten d
 - Contrast ratio checker op alle elementen checken, **Aantonen dat ik dit heb gedaan**. 
 - Kleurvariablen aanmaken voor het project. **Doen** en **Aantonen dat ik dit heb gedaan**. 
 - Security: 
+
+
   * Node is de nieuwste versie. 
   * Staat al een hash/bcrypt in voor wachtwoord. 
   * xss wordt ook al gebruikt. 
@@ -54,6 +56,11 @@ Dit doe ik pas op het einde en tussendoor.
 ## Kleurvariabelen aanmaken
 Ik heb de volgende variabelen toegevoegd en geïmplementeerd in mijn CSS. Deze CSS ga ik op het einde nog minifyen. 
 <img width="700" alt="Screenshot 2025-04-08 at 14 08 22" src="https://github.com/user-attachments/assets/299a17a9-f8b4-4dec-ae24-29bd5b9b6873" />
+
+## Performance check
+Onze LCP is goed, en dat betekent dat het grootste element op onze pagina, nu een grote afbeelding, snel zichtbaar is voor de gebruiker. Dit betekent dat de site snel laadt en dit goed is voor de SEO. 
+<img width="400" alt="Screenshot 2025-06-18 at 20 35 41" src="https://github.com/user-attachments/assets/3d893c34-924d-4e4f-98aa-caf1b157e7f2" />
+
 
 
 
