@@ -52,7 +52,7 @@ Nu moest ik de ESLint.config.js opnieuw schrijven, maar gebruik ik het oude best
 Dit doe ik pas op het einde en tussendoor. 
 
 ## Kleurvariabelen aanmaken
-
+Ik heb de volgende variabelen toegevoegd en geïmplementeerd in mijn CSS. Deze CSS ga ik op het einde nog minifyen. 
 <img width="700" alt="Screenshot 2025-04-08 at 14 08 22" src="https://github.com/user-attachments/assets/299a17a9-f8b4-4dec-ae24-29bd5b9b6873" />
 
 
