@@ -60,9 +60,11 @@ Ik heb de volgende variabelen toegevoegd en geïmplementeerd in mijn CSS. Deze C
 ## Performance check
 Onze LCP is goed, en dat betekent dat het grootste element op onze pagina, nu een grote afbeelding, snel zichtbaar is voor de gebruiker. Dit betekent dat de site snel laadt en dit goed is voor de SEO. Ik heb dit gecheckt op alle pagina's en op de Opgeslagen Artiesten pagina is de LCP het hoogst. Deze mag tot onder 2.5 seconden zijn en anders is het handig om maatregelen te nemen. 
 Opgeslagen artiesten:
+
 <img width="400" alt="Screenshot 2025-06-18 at 20 35 41" src="https://github.com/user-attachments/assets/3d893c34-924d-4e4f-98aa-caf1b157e7f2" />
 
 Tuneder pagina:
+
 <img width="400" alt="Screenshot 2025-06-18 at 20 51 51" src="https://github.com/user-attachments/assets/301b5fe7-0b94-48e3-a111-0d976d73effe" />
 
 Als je INP onder de 200 milliseconden zit betekent dat je pagina een goede "reactietijd" heeft als er een interactie is geweest. Als deze boven de 200ms komt, betekent dit dat je website verbetering nodig heeft. Dit kan door een lazy-load toe te voegen of onnodige JavaScript te verwijderen.  
