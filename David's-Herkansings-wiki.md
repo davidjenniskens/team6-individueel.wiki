@@ -36,13 +36,17 @@ Een deel van vakkundig ontwerpen is het schrijven van correcte code. Daarom gebr
 
 <img width="800" alt="Screenshot 2025-06-19 at 21 21 23" src="https://github.com/user-attachments/assets/c0bf5218-eba8-44fe-acd0-f313003398b0" />
 
-Vaak 'process' dat niet _defined_ is en 'error'. Error heb ik eruit kunnen halen door een parameter toe te voegen in de code, 
+Vaak 'process' dat niet _defined_ is en 'error'. Error heb ik eruit kunnen halen door een parameter toe te voegen in de code. Uiteindelijk heb ik mijn eslint.config.mjs bestand wat aanpassingen moeten maken. Dit heb ik d.m.v. [ESlint.org](Eslint.org) en ChatGPT weten uit te vogelen. 
 
-## Contrast ratio checker
-Dit doe ik pas op het einde en tussendoor. 
+Zo heb ik de 'process' foutcodes eruit kunnen halen door server.js (back-end) onder de globals.node te plaatsen. Deze objecten, zoals 'process', bestaan alleen in de Node omgeving. Omdat ik dus nu benoem dat deze objecten hieronder vallen, snapt ESlint dat dit dus correct is. 
+
+Verder staan 'Swiper' en 'List' er nu nog in. Door deze onder globals.browser te plaatsen en de waarde **true** te geven. Dit betekent dat ik ze niet hoef te definiëren en dat dat oké is. 
+
+Als ik nu 'npx eslint .' invoer krijg ik geen fouten meer in mijn code. 
+
 
 ## Kleurvariabelen aanmaken
-Ik heb de volgende variabelen toegevoegd en geïmplementeerd in mijn CSS. Deze CSS ga ik op het einde nog minifyen. 
+Ik heb de volgende variabelen toegevoegd en geïmplementeerd in mijn CSS. De CSS ga ik op het einde minifyen. 
 <img width="700" alt="Screenshot 2025-04-08 at 14 08 22" src="https://github.com/user-attachments/assets/299a17a9-f8b4-4dec-ae24-29bd5b9b6873" />
 
 ## Performance check
