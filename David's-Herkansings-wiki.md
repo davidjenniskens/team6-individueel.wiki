@@ -1,5 +1,7 @@
 # Introductie
-Als feedback kreeg ik dat ik een extra JS functionaliteit te bouwen en ik nog punten kon scoren op het gebied van Vakkundig Ontwerpen. daarom heb ik met de library Validator.js een extra functionaliteit die een extra laag veiligheid biedt. Op het gebied van Vakkundig Ontwerpen heb ik:
+Als feedback kreeg ik dat ik een extra JS functionaliteit te bouwen en ik nog punten kon scoren op het gebied van Vakkundig Ontwerpen. daarom heb ik met de library Validator.js een extra functionaliteit die een extra laag veiligheid biedt. Op het gebied van Vakkundig 
+
+Ontwerpen heb ik:
 * Code gevalideerd met ESlint.
 * Kleurvariabelen toegevoegd.
 * Een Performance check gedaan op alle pagina's van de website.
