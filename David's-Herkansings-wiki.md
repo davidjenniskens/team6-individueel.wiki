@@ -1,73 +1,14 @@
 # Introductie
-Ter voorbereiding van mijn herkansing heb ik een lijst gemaakt van alle punten die ik wil verbeteren/toevoegen, zo was mijn feedback dat er niet genoeg diepgang in JavaScript was en ik nog punten kon scoren op Vakkundig Ontwerpen.
+Als feedback kreeg ik dat ik een extra JS functionaliteit te bouwen en ik nog punten kon scoren op het gebied van Vakkundig Ontwerpen. daarom heb ik met de library Validator.js een extra functionaliteit die een extra laag veiligheid biedt. Op het gebied van Vakkundig Ontwerpen heb ik:
+* Code gevalideerd met ESlint.
+* Kleurvariabelen toegevoegd.
+* Een Performance check gedaan op alle pagina's van de website.
+* Het minify-en van CSS.
+
 
 ***
 
-
-## Dingen die ik wil aanpassen/doen:
-### Vakkundig ontwerpen:
-- Gebruik maken van linter om code te valideren, is al wel geïnstalleerd. **Doen** en **Aantonen dat ik dit heb gedaan**.
-- Contrast ratio checker op alle elementen checken, **Aantonen dat ik dit heb gedaan**. 
-- Kleurvariablen aanmaken voor het project. **Doen** en **Aantonen dat ik dit heb gedaan**. 
-- Security: 
-
-
-  * Node is de nieuwste versie. 
-  * Staat al een hash/bcrypt in voor wachtwoord. 
-  * xss wordt ook al gebruikt. 
-  * Validator.js gebruiken **Doen**
-- Onderzoeken hoe de performance van de website omhoog kan, door bijv. minify-en van CSS **Doen**
-
-### Javascript skills:
-- “Wachtwoord vergeten” functie toevoegen - bcrypt library. —> Verstuurd mail. **Doen**
-- Wachtwoord moet voldoen aan zoveel tekens, kleine letter en grote letters**Doen**
-- Validator.js gebruiken. **Doen**
-
-### Extra’s:
-- Animaties met een JS Library (Anime Js, Three JS of ScrollReveal) **Extra**
-- Wellicht met keyframe animaties werken (waar op de website is hier nog plek voor/Javascript library gebruiken voor Animatie (Three JS, Anime JS). 
-- Als wachtwoord nu niet overeen komt, res.send("Wachtwoord komt niet overeen”), hier een res.render(pages/pagina) van maken en ontwerpen. 
-- Cursor veranderen in een zwart bolletje, verandert van kleur als hij over tekst of buttons heen gaat. Inspiratie opgedaan bij [studiovibe.nl](https://studiovibe.nl).
-
-
-# Vakkundig Ontwerpen
-## Gebruik maken van *ESlint*
-Een deel van vakkundig ontwerpen is het schrijven van correcte code. Daarom gebruik ik ESlint. Op het begin van het project had ik al ESlint geïnstalleerd, hier stonden alleen nog wat fouten in. Zo kreeg ik nu nog de volgende foutcodes:
-
-<img width="800" alt="Screenshot 2025-06-19 at 21 21 23" src="https://github.com/user-attachments/assets/c0bf5218-eba8-44fe-acd0-f313003398b0" />
-
-Vaak 'process' dat niet _defined_ is en 'error'. Error heb ik eruit kunnen halen door een parameter toe te voegen in de code. Uiteindelijk heb ik mijn eslint.config.mjs bestand wat aanpassingen moeten maken. Dit heb ik d.m.v. [ESlint.org](Eslint.org) en ChatGPT weten uit te vogelen. 
-
-Zo heb ik de 'process' foutcodes eruit kunnen halen door server.js (back-end) onder de globals.node te plaatsen. Deze objecten, zoals 'process', bestaan alleen in de Node omgeving. Omdat ik dus nu benoem dat deze objecten hieronder vallen, snapt ESlint dat dit dus correct is. 
-
-Verder staan 'Swiper' en 'List' er nu nog in. Door deze onder globals.browser te plaatsen en de waarde **true** te geven. Dit betekent dat ik ze niet hoef te definiëren en dat dat oké is. 
-
-Als ik nu 'npx eslint .' invoer krijg ik geen fouten meer in mijn code. 
-
-
-## Kleurvariabelen aanmaken
-Ik heb de volgende variabelen toegevoegd en geïmplementeerd in mijn CSS. De CSS ga ik op het einde minifyen. 
-<img width="700" alt="Screenshot 2025-04-08 at 14 08 22" src="https://github.com/user-attachments/assets/299a17a9-f8b4-4dec-ae24-29bd5b9b6873" />
-
-## Performance check
-Onze LCP is goed, en dat betekent dat het grootste element op onze pagina, nu een grote afbeelding, snel zichtbaar is voor de gebruiker. Dit betekent dat de site snel laadt en dit goed is voor de SEO. Ik heb dit gecheckt op alle pagina's en op de Opgeslagen Artiesten pagina is de LCP het hoogst. Deze mag tot onder 2.5 seconden zijn en anders is het handig om maatregelen te nemen. 
-Opgeslagen artiesten:
-
-<img width="400" alt="Screenshot 2025-06-18 at 20 35 41" src="https://github.com/user-attachments/assets/3d893c34-924d-4e4f-98aa-caf1b157e7f2" />
-
-Tuneder pagina:
-
-<img width="400" alt="Screenshot 2025-06-18 at 20 51 51" src="https://github.com/user-attachments/assets/301b5fe7-0b94-48e3-a111-0d976d73effe" />
-
-Als je INP onder de 200 milliseconden zit betekent dat je pagina een goede "reactietijd" heeft als er een interactie is geweest. Als deze boven de 200ms komt, betekent dit dat je website verbetering nodig heeft. Dit kan door een lazy-load toe te voegen of onnodige JavaScript te verwijderen.  
-
-## Minify CSS
-Met behulp van [Toptal](https://www.toptal.com/developers/cssminifier) heb ik mijn CSS gemakkelijk kunnen minifyen. Dit heeft alle witruimte en opmerkingen verwijderd voor zo'n hoog mogelijke Performance. 
-<img width="500" alt="Screenshot 2025-06-18 at 21 44 06" src="https://github.com/user-attachments/assets/3fe79ff2-50a4-4be7-b256-81646b0cc8d8" />
-
-Ik heb overigens wel een extra CSS file aangemaakt die niet is gelinkt aan een pagina, maar als ik later nog veranderingen zou willen maken dat dit makkelijk kan. 
-
-# JavaScript skills
+# JavaScript Functionaliteit bouwen
 ## Validator.js toevoegen voor mailadres
 Eerste stap om validator.js te gebruiken is om deze toe te voegen. Dit door command _npm i validator_, het installeren van de validator heb ik met behulp van de [NPM website](https://www.npmjs.com/package/validator) gedaan. Verder heb ik de onderstaande code toegevoegd aan de server.js, maar heb ik alleen de _var_ veranderd naar een _const_. 
 <img width="700" alt="Screenshot 2025-04-08 at 14 45 16" src="https://github.com/user-attachments/assets/41805b89-fea9-486b-8a85-295d9d55e439" />
@@ -141,12 +82,43 @@ Resultaat:
 <img width="400" alt="Screenshot 2025-06-02 at 22 55 05" src="https://github.com/user-attachments/assets/a788f4dd-419f-49e9-9f32-dc70cd3be902" />
 
 
+***
 
-## Loading state toevoegen
-Terwijl ik bezig was met de code van DLO over _API met loading state en foutafhandeling_ te kopiëren en in mijn eigen code te verwerken, zag ik dat wij al een loading state hadden op onze pagina. Dit gebeurt namelijk tijdens het zoeken naar artiesten in de Spotify API. Maar ik wilde een loading state toevoegen bij de **Opgeslagen Artiesten** pagina. 
 
-Ik heb eerst de code overgenomen van DLO. Bij het zoeken naar de url in `const response = await fetch(...) ` in de server.js kwam er achter dat er een link was naar de Spotify API. Zie onderstaande link:
 
-<img width="400" alt="Screenshot 2025-06-16 at 22 27 35" src="https://github.com/user-attachments/assets/57a14c58-5a27-466d-a470-3c9c0f1fc604" />
+# Vakkundig Ontwerpen
+## Gebruik maken van *ESlint*
+Een deel van vakkundig ontwerpen is het schrijven van correcte code. Daarom gebruik ik ESlint. Op het begin van het project had ik al ESlint geïnstalleerd, hier stonden alleen nog wat fouten in. Zo kreeg ik nu nog de volgende foutcodes:
 
-Deze haalt alleen maar 1 artiest op en niet de opgeslagen artiesten. Hier kwam ik later achter m.b.v. ChatGPT dat de opgeslagen artiesten uit de back-end komen. Je haalt dus de ArtistsID op bij de Get/opgeslagen-artiesten route, deze wordt dus samen met de pagina opgehaald. Hier heb je dus ook geen loading state voor nodig. Daarom ga ik het _faken_ om een gevoel te geven aan de gebruiker dat er iets is gebeurt.
+<img width="800" alt="Screenshot 2025-06-19 at 21 21 23" src="https://github.com/user-attachments/assets/c0bf5218-eba8-44fe-acd0-f313003398b0" />
+
+Vaak 'process' dat niet _defined_ is en 'error'. Error heb ik eruit kunnen halen door een parameter toe te voegen in de code. Uiteindelijk heb ik mijn eslint.config.mjs bestand wat aanpassingen moeten maken. Dit heb ik d.m.v. [ESlint.org](Eslint.org) en ChatGPT weten uit te vogelen. 
+
+Zo heb ik de 'process' foutcodes eruit kunnen halen door server.js (back-end) onder de globals.node te plaatsen. Deze objecten, zoals 'process', bestaan alleen in de Node omgeving. Omdat ik dus nu benoem dat deze objecten hieronder vallen, snapt ESlint dat dit dus correct is. 
+
+Verder staan 'Swiper' en 'List' er nu nog in. Door deze onder globals.browser te plaatsen en de waarde **true** te geven. Dit betekent dat ik ze niet hoef te definiëren en dat dat oké is. 
+
+Als ik nu 'npx eslint .' invoer krijg ik geen fouten meer in mijn code. 
+
+
+## Kleurvariabelen aanmaken
+Ik heb de volgende variabelen toegevoegd en geïmplementeerd in mijn CSS. De CSS ga ik op het einde minifyen. 
+<img width="700" alt="Screenshot 2025-04-08 at 14 08 22" src="https://github.com/user-attachments/assets/299a17a9-f8b4-4dec-ae24-29bd5b9b6873" />
+
+## Performance check
+Onze LCP is goed, en dat betekent dat het grootste element op onze pagina, nu een grote afbeelding, snel zichtbaar is voor de gebruiker. Dit betekent dat de site snel laadt en dit goed is voor de SEO. Ik heb dit gecheckt op alle pagina's en op de Opgeslagen Artiesten pagina is de LCP het hoogst. Deze mag tot onder 2.5 seconden zijn en anders is het handig om maatregelen te nemen. 
+Opgeslagen artiesten:
+
+<img width="400" alt="Screenshot 2025-06-18 at 20 35 41" src="https://github.com/user-attachments/assets/3d893c34-924d-4e4f-98aa-caf1b157e7f2" />
+
+Tuneder pagina:
+
+<img width="400" alt="Screenshot 2025-06-18 at 20 51 51" src="https://github.com/user-attachments/assets/301b5fe7-0b94-48e3-a111-0d976d73effe" />
+
+Als je INP onder de 200 milliseconden zit betekent dat je pagina een goede "reactietijd" heeft als er een interactie is geweest. Als deze boven de 200ms komt, betekent dit dat je website verbetering nodig heeft. Dit kan door een lazy-load toe te voegen of onnodige JavaScript te verwijderen.  
+
+## Minify CSS
+Met behulp van [Toptal](https://www.toptal.com/developers/cssminifier) heb ik mijn CSS gemakkelijk kunnen minifyen. Dit heeft alle witruimte en opmerkingen verwijderd voor zo'n hoog mogelijke Performance. 
+<img width="500" alt="Screenshot 2025-06-18 at 21 44 06" src="https://github.com/user-attachments/assets/3fe79ff2-50a4-4be7-b256-81646b0cc8d8" />
+
+Ik heb overigens wel een extra CSS file aangemaakt die niet is gelinkt aan een pagina, maar als ik later nog veranderingen zou willen maken dat dit makkelijk kan. 
