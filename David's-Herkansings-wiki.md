@@ -119,6 +119,7 @@ Als je INP onder de 200 milliseconden zit betekent dat je pagina een goede "reac
 
 ## Minify CSS
 Met behulp van [Toptal](https://www.toptal.com/developers/cssminifier) heb ik mijn CSS gemakkelijk kunnen minifyen. Dit heeft alle witruimte en opmerkingen verwijderd voor zo'n hoog mogelijke Performance. 
+
 <img width="500" alt="Screenshot 2025-06-18 at 21 44 06" src="https://github.com/user-attachments/assets/3fe79ff2-50a4-4be7-b256-81646b0cc8d8" />
 
 Ik heb overigens wel een extra CSS file aangemaakt die niet is gelinkt aan een pagina, maar als ik later nog veranderingen zou willen maken dat dit makkelijk kan. 
